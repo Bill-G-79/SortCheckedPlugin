@@ -4,4 +4,4 @@ An Obsidian plugin that moves checked top-level tasks to the bottom of their lis
 
 The sort runs shortly after an edit. Headings and other non-task content are left in place.
 
-Vibe coded with GitHub Copilot.
+Agentic coded with GitHub Copilot.
